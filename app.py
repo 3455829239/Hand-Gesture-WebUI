@@ -47,7 +47,8 @@ with gr.Blocks(title="手势数字识别系统（0-9）") as demo:
         # 右侧区域：实时摄像头识别
         with gr.Column(scale=1):
             gr.Markdown("### 通道2：摄像头实时拍摄识别")
-            cam_input = gr.Image(type="numpy", streaming=True, label="实时摄像头画面", source="webcam")
+            # 修改后
+            cam_input = gr.Image(type="numpy", streaming=True, label="实时摄像头画面", sources="webcam")
             cam_btn = gr.Button("识别当前摄像头画面", variant="secondary")
 
     # 统一结果输出框
